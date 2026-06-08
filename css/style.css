@@ -1,0 +1,45 @@
+/* Правило для body: зміна шрифту та розміру тексту */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+}
+
+/* Правило для header: зміна кольору фону */
+header {
+  background-color: #e6f2ff; /* Світло-блакитний */
+}
+
+/* Правило для nav: зміна кольору фону */
+nav {
+  background-color: #b3d9ff;
+}
+
+/* Правило для main: зміна кольору фону та розміру тексту */
+main {
+  background-color: #ffffff;
+  font-size: 18px;
+}
+
+/* Правило для footer: зміна кольору фону */
+footer {
+  background-color: #f2f2f2; /* Світло-сірий */
+  padding: 10px;
+}
+
+/* Правило для li: зміна відображення та ширини */
+li {
+  display: inline-block;
+  width: 150px;
+}
+
+/* Правило для h1: вирівнювання тексту, зміна шрифту та кольору */
+h1 {
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  color: #2c3e50; /* Темно-синій/сірий */
+}
+
+/* Правило для p: зміна міжрядкового інтервалу */
+p {
+  line-height: 1.6;
+}
